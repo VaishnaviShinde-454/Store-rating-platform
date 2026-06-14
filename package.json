@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "jsonwebtoken": "^9.0.3",
+    "react-router-dom": "^7.17.0"
+  }
+}
